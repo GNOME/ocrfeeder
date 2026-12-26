@@ -1,0 +1,1350 @@
+# Azerbaijani translation for ocrfeeder.
+# Copyright (C) 2026 ocrfeeder's COPYRIGHT HOLDER
+# This file is distributed under the same license as the ocrfeeder package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+# Ramal Rahimov <jhonaluman@gmail.com>, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: ocrfeeder master\n"
+"Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/ocrfeeder/issues/\n"
+"POT-Creation-Date: 2022-03-13 11:35+0000\n"
+"PO-Revision-Date: 2026-12-26 19:39+0300\n"
+"Last-Translator: Ramal Rahimov <jhonaluman@gmail.com>\n"
+"Language-Team: Azerbaijan Linux Community <https://azelinux.com>\n"
+"Language: az\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: ../resources/org.gnome.OCRFeeder.desktop.in.h:1 ../resources/org.gnome.OCRFeeder.appdata.xml.in.h:1
+msgid "OCRFeeder"
+msgstr "OCRFeeder"
+
+#: ../resources/org.gnome.OCRFeeder.desktop.in.h:2
+msgid "The complete OCR suite."
+msgstr "Tam OCR paketi."
+
+#: ../resources/org.gnome.OCRFeeder.desktop.in.h:3
+msgid "OCR;Optical Character Recognition;CuneiForm;GOCR;Ocrad;Tesseract;Document Recognition;Scanner;Scanning;"
+msgstr "OCR;Optik simvol tanıma;Skaner;Optical Character Recognition;CuneiForm;GOCR;Ocrad;Tesseract;Document Recognition;Scanner;Scanning;"
+
+#: ../resources/org.gnome.OCRFeeder.appdata.xml.in.h:2
+msgid "The complete OCR suite"
+msgstr "Tam OCR paketi"
+
+#: ../resources/org.gnome.OCRFeeder.appdata.xml.in.h:3
+msgid "OCRFeeder is a document layout analysis and optical character recognition system."
+msgstr "OCRFeeder sənəd düzülüşünün təhlili və optik simvol tanıma sistemidir."
+
+#: ../resources/org.gnome.OCRFeeder.appdata.xml.in.h:4
+msgid "Given the images it will automatically outline its contents, distinguish between what's graphics and text and perform OCR over the latter. It generates multiple formats being its main one ODT."
+msgstr "Verilmiş şəkillərin məzmununu avtomatik ayırır, qrafika ilə mətni fərqləndirir və mətndə OCR aparır. O, bir neçə formatda nəticə yaradır, əsas formatı ODT-dir."
+
+#: ../resources/org.gnome.OCRFeeder.appdata.xml.in.h:5
+msgid "It features a complete GTK graphical user interface that allows the users to correct any unrecognized characters, defined or correct bounding boxes, set paragraph styles, clean the input images, import PDFs, save and load the project, export everything to multiple formats, etc."
+msgstr "Onun tam GTK qrafik istifadəçi interfeysi var; istifadəçilər tanınmayan simvolları düzəldə, əhatə düzbucaqlılarını təyin edə və ya düzəldə, paraqraf üslublarını qura, giriş şəkillərini təmizləyə, PDF idxal edə, layihəni saxlayıb yükləyə, hər şeyi bir neçə formata ixrac edə bilər və s."
+
+#: ../resources/org.gnome.OCRFeeder.appdata.xml.in.h:6 ../src/ocrfeeder/studio/widgetPresenter.py:1573
+msgid "Content Areas"
+msgstr "Məzmun sahələri"
+
+#: ../resources/org.gnome.OCRFeeder.appdata.xml.in.h:7 ../src/ocrfeeder/studio/widgetPresenter.py:925
+msgid "Unpaper Image Processor"
+msgstr "Unpaper şəkil emalçısı"
+
+#: ../resources/org.gnome.OCRFeeder.appdata.xml.in.h:8 ../resources/spell-checker.ui.h:1
+msgid "Check spelling"
+msgstr "Orfoqrafiyanı yoxla"
+
+#: ../resources/org.gnome.OCRFeeder.appdata.xml.in.h:9
+msgid "Bug Fixes:"
+msgstr "Xəta düzəlişləri:"
+
+#: ../resources/org.gnome.OCRFeeder.appdata.xml.in.h:10
+msgid "Fix PDF importation, which was broken after the Python 3 port (thanks to @scx)"
+msgstr "Python 3-ə keçiddən sonra pozulan PDF idxalı düzəldildi (@scx-ə təşəkkürlər)"
+
+#: ../resources/org.gnome.OCRFeeder.appdata.xml.in.h:11
+msgid "Allow to import PDF files whose paths have characters Ghostscript doesn't like"
+msgstr "Yolunda Ghostscript-in bəyənmədiyi simvollar olan PDF fayllarını idxal etməyə icazə verildi"
+
+#: ../resources/org.gnome.OCRFeeder.appdata.xml.in.h:12
+msgid "Ship the appdata.xml.in the tarball"
+msgstr "appdata.xml.in tarball-a daxil edildi"
+
+#: ../resources/org.gnome.OCRFeeder.appdata.xml.in.h:13
+msgid "Improvements:"
+msgstr "Təkmilləşdirmələr:"
+
+#: ../resources/org.gnome.OCRFeeder.appdata.xml.in.h:14
+msgid "Python 3 is now used, making the unicode issues go away for good"
+msgstr "Artıq Python 3 istifadə olunur, unicode problemləri birdəfəlik aradan qalxdı"
+
+#: ../resources/org.gnome.OCRFeeder.appdata.xml.in.h:15
+msgid "The main window is now bigger"
+msgstr "Əsas pəncərə artıq daha böyükdür"
+
+#: ../resources/org.gnome.OCRFeeder.appdata.xml.in.h:16
+msgid "The image clip is now expandible"
+msgstr "Şəkil kəsimi artıq genişləndirilə bilir"
+
+#: ../resources/org.gnome.OCRFeeder.appdata.xml.in.h:17
+msgid "The manpages have been updated with the missing options"
+msgstr "Təlimat səhifələri çatışmayan seçimlərlə yeniləndi"
+
+#: ../resources/org.gnome.OCRFeeder.appdata.xml.in.h:18
+msgid "Fix icons in the boxes' editor text align buttons"
+msgstr "Qutu redaktorundakı mətn düzləndirmə düymələrinin nişanları düzəldildi"
+
+#: ../resources/org.gnome.OCRFeeder.appdata.xml.in.h:19
+msgid "Install the application icon in the right place"
+msgstr "Tətbiq nişanı düzgün yerə quraşdırılır"
+
+#: ../resources/org.gnome.OCRFeeder.appdata.xml.in.h:20
+msgid "Many issues in the scanner dialog have been fixed (scanner options, UI problems, etc.)"
+msgstr "Skaner pəncərəsindəki bir çox problem düzəldildi (skaner seçimləri, interfeys problemləri və s.)"
+
+#: ../resources/org.gnome.OCRFeeder.appdata.xml.in.h:21
+msgid "The Preferences dialog is now smaller (the big contents are wrapped in a scrolled window)"
+msgstr "Seçimlər pəncərəsi artıq daha kiçikdir (böyük məzmun sürüşən pəncərədə yerləşdirilib)"
+
+#: ../resources/org.gnome.OCRFeeder.appdata.xml.in.h:22
+msgid "All dialogs are now centered to the main window"
+msgstr "Bütün pəncərələr artıq əsas pəncərəyə görə mərkəzlənir"
+
+#: ../resources/org.gnome.OCRFeeder.appdata.xml.in.h:23
+msgid "Use XDG user's configuration directory instead of .ocrfeeder"
+msgstr ".ocrfeeder əvəzinə istifadəçinin XDG konfiqurasiya kataloqundan istifadə olunur"
+
+#: ../resources/org.gnome.OCRFeeder.appdata.xml.in.h:24
+msgid "Fix Gtk thread related problems"
+msgstr "Gtk iş axınları ilə bağlı problemlər düzəldildi"
+
+#: ../resources/org.gnome.OCRFeeder.appdata.xml.in.h:25
+msgid "Fix unicode issues when saving a project and exporting a document"
+msgstr "Layihəni saxlayanda və sənədi ixrac edəndə yaranan unicode problemləri düzəldildi"
+
+#: ../resources/org.gnome.OCRFeeder.appdata.xml.in.h:26
+msgid "Fix issue when exporting a picture in a document from a loaded project"
+msgstr "Yüklənmiş layihədən sənəddəki şəkli ixrac edəndə yaranan problem düzəldildi"
+
+#: ../resources/org.gnome.OCRFeeder.appdata.xml.in.h:27
+msgid "Fix ODT exportation button's icon"
+msgstr "ODT ixracı düyməsinin nişanı düzəldildi"
+
+#: ../resources/org.gnome.OCRFeeder.appdata.xml.in.h:28
+msgid "New Features:"
+msgstr "Yeni imkanlar:"
+
+#: ../resources/org.gnome.OCRFeeder.appdata.xml.in.h:29
+msgid "Add support for multiple image TIFFs"
+msgstr "Çox şəkilli TIFF dəstəyi əlavə edildi"
+
+#: ../resources/org.gnome.OCRFeeder.appdata.xml.in.h:30
+msgid "Port the application to GObject Introspection"
+msgstr "Tətbiq GObject Introspection-a keçirildi"
+
+#: ../resources/org.gnome.OCRFeeder.appdata.xml.in.h:31
+msgid "Scan with 300 DPI and in color mode"
+msgstr "300 DPI və rəngli rejimdə skan et"
+
+#: ../resources/org.gnome.OCRFeeder.appdata.xml.in.h:32
+msgid "Use the last visited directory when adding a new image"
+msgstr "Yeni şəkil əlavə edəndə son baxılan kataloqdan istifadə olunur"
+
+#: ../resources/org.gnome.OCRFeeder.appdata.xml.in.h:33
+msgid "Warn when no OCR engines are found on startup or when performing the recognition"
+msgstr "Başlanğıcda və ya tanıma zamanı OCR mühərriki tapılmayanda xəbərdarlıq edilir"
+
+#: ../resources/org.gnome.OCRFeeder.appdata.xml.in.h:34
+msgid "Update the box editor's OCR controls sensitiveness according to the existence of OCR engines"
+msgstr "Qutu redaktorundakı OCR idarəetmələrinin aktivliyi OCR mühərriklərinin mövcudluğuna uyğun yenilənir"
+
+#: ../resources/org.gnome.OCRFeeder.appdata.xml.in.h:35
+msgid "Fix PIL importation"
+msgstr "PIL idxalı düzəldildi"
+
+#: ../resources/org.gnome.OCRFeeder.appdata.xml.in.h:36
+msgid "Fix error when exporting a PDF with empty text areas"
+msgstr "Boş mətn sahələri olan PDF-i ixrac edəndə yaranan xəta düzəldildi"
+
+#: ../resources/org.gnome.OCRFeeder.appdata.xml.in.h:37
+msgid "Fix PDF output options in ocrfeeder-cli"
+msgstr "ocrfeeder-cli-də PDF çıxış seçimləri düzəldildi"
+
+#: ../resources/org.gnome.OCRFeeder.appdata.xml.in.h:38
+msgid "Fix getting engine name in ocrfeeder-cli"
+msgstr "ocrfeeder-cli-də mühərrik adının alınması düzəldildi"
+
+#: ../resources/org.gnome.OCRFeeder.appdata.xml.in.h:39
+msgid "Fix the use of newer versions of Unpaper"
+msgstr "Unpaper-in yeni versiyalarının istifadəsi düzəldildi"
+
+#: ../resources/org.gnome.OCRFeeder.appdata.xml.in.h:40
+msgid "Fix text in the pages icon view"
+msgstr "Səhifələrin nişan görünüşündəki mətn düzəldildi"
+
+#: ../resources/org.gnome.OCRFeeder.appdata.xml.in.h:41
+msgid "Fix reordering pages in the icon view"
+msgstr "Nişan görünüşündə səhifələrin sırasının dəyişdirilməsi düzəldildi"
+
+#: ../resources/org.gnome.OCRFeeder.appdata.xml.in.h:42
+msgid "Fix issues when no locale is set"
+msgstr "Lokal təyin edilməyəndə yaranan problemlər düzəldildi"
+
+#: ../resources/org.gnome.OCRFeeder.appdata.xml.in.h:43
+msgid "Fix loading project with more than one page"
+msgstr "Birdən çox səhifəli layihənin yüklənməsi düzəldildi"
+
+#: ../resources/org.gnome.OCRFeeder.appdata.xml.in.h:44
+msgid "Fix updating the OCR engines in the BoxEditor"
+msgstr "BoxEditor-da OCR mühərriklərinin yenilənməsi düzəldildi"
+
+#: ../resources/org.gnome.OCRFeeder.appdata.xml.in.h:45
+msgid "New and Updated Translations:"
+msgstr "Yeni və yenilənmiş tərcümələr:"
+
+#: ../resources/org.gnome.OCRFeeder.appdata.xml.in.h:46
+msgid "Marek Černocký [cz]"
+msgstr "Marek Černocký [cz]"
+
+#: ../resources/org.gnome.OCRFeeder.appdata.xml.in.h:47
+msgid "Daniel Mustieles [es]"
+msgstr "Daniel Mustieles [es]"
+
+#: ../resources/org.gnome.OCRFeeder.appdata.xml.in.h:48
+msgid "Fran Diéguez [gl]"
+msgstr "Fran Diéguez [gl]"
+
+#: ../resources/org.gnome.OCRFeeder.appdata.xml.in.h:49
+msgid "Dimitris Spingos [el]"
+msgstr "Dimitris Spingos [el]"
+
+#: ../resources/org.gnome.OCRFeeder.appdata.xml.in.h:50
+msgid "Aharon Don [he]"
+msgstr "Aharon Don [he]"
+
+#: ../resources/org.gnome.OCRFeeder.appdata.xml.in.h:51
+msgid "Attila Hammer, Gabor Kelemen [hu]"
+msgstr "Attila Hammer, Gabor Kelemen [hu]"
+
+#: ../resources/org.gnome.OCRFeeder.appdata.xml.in.h:52
+msgid "Rafael Ferreira [pt_BR]"
+msgstr "Rafael Ferreira [pt_BR]"
+
+#: ../resources/org.gnome.OCRFeeder.appdata.xml.in.h:53
+msgid "Martin Srebotnjak [sl]"
+msgstr "Martin Srebotnjak [sl]"
+
+#: ../resources/org.gnome.OCRFeeder.appdata.xml.in.h:54
+msgid "Мирослав Николић [sr]"
+msgstr "Мирослав Николић [sr]"
+
+#: ../resources/org.gnome.OCRFeeder.appdata.xml.in.h:55
+msgid "Piotr Drąg [uk]"
+msgstr "Piotr Drąg [uk]"
+
+#: ../resources/org.gnome.OCRFeeder.appdata.xml.in.h:56
+msgid "Wylmer Wang [zh_CN]"
+msgstr "Wylmer Wang [zh_CN]"
+
+#: ../resources/spell-checker.ui.h:2
+msgid "Misspelled word:"
+msgstr "Səhv yazılmış söz:"
+
+#: ../resources/spell-checker.ui.h:3
+msgid "Change _to:"
+msgstr "_Buna dəyiş:"
+
+#: ../resources/spell-checker.ui.h:4
+msgid "_Suggestions:"
+msgstr "_Təkliflər:"
+
+#: ../resources/spell-checker.ui.h:5
+msgid "Cha_nge"
+msgstr "_Dəyiş"
+
+#: ../resources/spell-checker.ui.h:6
+msgid "Ignore _All"
+msgstr "_Hamısını nəzərə alma"
+
+#: ../resources/spell-checker.ui.h:7
+msgid "Change A_ll"
+msgstr "_Hamısını dəyiş"
+
+#: ../resources/spell-checker.ui.h:8 ../src/ocrfeeder/studio/studioBuilder.py:422
+msgid "_Ignore"
+msgstr "_Nəzərə alma"
+
+#: ../resources/spell-checker.ui.h:9
+msgid "Language:"
+msgstr "Dil:"
+
+#: ../resources/spell-checker.ui.h:10
+msgid "<b>Language</b>"
+msgstr "<b>Dil</b>"
+
+#: ../src/ocrfeeder/feeder/imageManipulation.py:35
+#, python-format
+msgid ""
+"A problem occurred while trying to open the image:\n"
+" %s\n"
+"Ensure the image exists or try converting it to another format."
+msgstr ""
+"Şəkli açmağa çalışarkən problem yarandı:\n"
+" %s\n"
+"Şəklin mövcud olduğunu yoxlayın və ya onu başqa formata çevirməyə çalışın."
+
+#: ../src/ocrfeeder/studio/studioBuilder.py:62
+msgid "ODT"
+msgstr "ODT"
+
+#: ../src/ocrfeeder/studio/studioBuilder.py:63
+msgid "HTML"
+msgstr "HTML"
+
+#: ../src/ocrfeeder/studio/studioBuilder.py:64 ../src/ocrfeeder/studio/studioBuilder.py:245
+msgid "PDF"
+msgstr "PDF"
+
+#: ../src/ocrfeeder/studio/studioBuilder.py:65
+msgid "Plain Text"
+msgstr "Sadə mətn"
+
+#: ../src/ocrfeeder/studio/studioBuilder.py:171
+msgid "Images"
+msgstr "Şəkillər"
+
+#: ../src/ocrfeeder/studio/studioBuilder.py:189
+msgid "Obtaining scanners"
+msgstr "Skanerlər alınır"
+
+#: ../src/ocrfeeder/studio/studioBuilder.py:189 ../src/ocrfeeder/studio/studioBuilder.py:215 ../src/ocrfeeder/studio/studioBuilder.py:259 ../src/ocrfeeder/studio/widgetModeler.py:353 ../src/ocrfeeder/studio/widgetModeler.py:358 ../src/ocrfeeder/studio/widgetModeler.py:412 ../src/ocrfeeder/studio/widgetModeler.py:509
+msgid "Please wait…"
+msgstr "Gözləyin…"
+
+#: ../src/ocrfeeder/studio/studioBuilder.py:215
+msgid "Scanning"
+msgstr "Skan olunur"
+
+#: ../src/ocrfeeder/studio/studioBuilder.py:220
+msgid "No scanner devices were found"
+msgstr "Skaner cihazı tapılmadı"
+
+#: ../src/ocrfeeder/studio/studioBuilder.py:221 ../src/ocrfeeder/studio/studioBuilder.py:236 ../src/ocrfeeder/studio/widgetPresenter.py:1213 ../src/ocrfeeder/studio/widgetPresenter.py:1224
+msgid "Error"
+msgstr "Xəta"
+
+#: ../src/ocrfeeder/studio/studioBuilder.py:235
+msgid "Error scanning page"
+msgstr "Səhifəni skan edərkən xəta"
+
+#: ../src/ocrfeeder/studio/studioBuilder.py:259
+msgid "Loading PDF"
+msgstr "PDF yüklənir"
+
+#: ../src/ocrfeeder/studio/studioBuilder.py:289
+msgid "Export pages"
+msgstr "Səhifələri ixrac et"
+
+#: ../src/ocrfeeder/studio/studioBuilder.py:308
+msgid "Are you sure you want to delete the current image?"
+msgstr "Cari şəkli silmək istədiyinizə əminsiniz?"
+
+#: ../src/ocrfeeder/studio/studioBuilder.py:380
+msgid "Are you sure you want to clear the project?"
+msgstr "Layihəni təmizləmək istədiyinizə əminsiniz?"
+
+#: ../src/ocrfeeder/studio/studioBuilder.py:418 ../src/ocrfeeder/studio/widgetPresenter.py:1860
+msgid "No OCR engines available"
+msgstr "OCR mühərriki yoxdur"
+
+#: ../src/ocrfeeder/studio/studioBuilder.py:419 ../src/ocrfeeder/studio/widgetPresenter.py:1861
+msgid ""
+"No OCR engines were found in the system.\n"
+"Please make sure you have OCR engines installed and available."
+msgstr ""
+"Sistemdə OCR mühərriki tapılmadı.\n"
+"OCR mühərriklərinin quraşdırıldığını və əlçatan olduğunu yoxlayın."
+
+#: ../src/ocrfeeder/studio/studioBuilder.py:424 ../src/ocrfeeder/studio/studioBuilder.py:479
+msgid "_Open OCR Engines Manager Dialog"
+msgstr "OCR mühərrikləri meneceri pəncərəsini _aç"
+
+#: ../src/ocrfeeder/studio/studioBuilder.py:477
+msgid "_Keep Current Configuration"
+msgstr "Cari konfiqurasiyanı _saxla"
+
+#: ../src/ocrfeeder/studio/studioBuilder.py:481
+#, python-format
+msgid ""
+"The following OCR engines' arguments might need to be updated but it appears you have changed their default configuration so they need to be updated manually:\n"
+"  <b>%(engines)s</b>\n"
+"\n"
+"If you do not want to keep your changes you can just remove the current configuration and have your OCR engines detected again."
+msgstr ""
+"Bu OCR mühərriklərinin arqumentləri yenilənməli ola bilər, amma görünür, siz onların standart konfiqurasiyasını dəyişmisiniz, ona görə əllə yenilənməlidirlər:\n"
+"  <b>%(engines)s</b>\n"
+"\n"
+"Dəyişikliklərinizi saxlamaq istəmirsinizsə, cari konfiqurasiyanı silib OCR mühərriklərinizin yenidən aşkarlanmasını təmin edə bilərsiniz."
+
+#: ../src/ocrfeeder/studio/studioBuilder.py:502
+msgid "The project hasn't been saved."
+msgstr "Layihə saxlanılmayıb."
+
+#: ../src/ocrfeeder/studio/studioBuilder.py:503
+msgid "Do you want to save it before closing?"
+msgstr "Bağlamazdan əvvəl onu saxlamaq istəyirsiniz?"
+
+#: ../src/ocrfeeder/studio/studioBuilder.py:504
+msgid "Close anyway"
+msgstr "Yenə də bağla"
+
+#: ../src/ocrfeeder/studio/widgetModeler.py:69
+msgid "Selectable areas"
+msgstr "Seçilə bilən sahələr"
+
+#: ../src/ocrfeeder/studio/widgetModeler.py:353
+msgid "Preparing image"
+msgstr "Şəkil hazırlanır"
+
+#: ../src/ocrfeeder/studio/widgetModeler.py:355
+#, python-format
+msgid "Preparing image %(current_index)s/%(total)s"
+msgstr "Şəkil hazırlanır %(current_index)s/%(total)s"
+
+#: ../src/ocrfeeder/studio/widgetModeler.py:412
+msgid "Deskewing image"
+msgstr "Şəklin əyriliyi düzəldilir"
+
+#: ../src/ocrfeeder/studio/widgetModeler.py:439
+msgid "No images added"
+msgstr "Şəkil əlavə edilməyib"
+
+#: ../src/ocrfeeder/studio/widgetModeler.py:442
+#, python-format
+msgid "Zoom: %s %%"
+msgstr "Miqyas: %s %%"
+
+#: ../src/ocrfeeder/studio/widgetModeler.py:444
+#, python-format
+msgid "Resolution: %.2f x %.2f"
+msgstr "İcazə: %.2f x %.2f"
+
+#: ../src/ocrfeeder/studio/widgetModeler.py:446
+#, python-format
+msgid "Page size: %i x %i"
+msgstr "Səhifənin ölçüsü: %i x %i"
+
+#: ../src/ocrfeeder/studio/widgetModeler.py:487
+msgid ""
+"There are changes that may be overwritten by the new recognition.\n"
+"\n"
+"Do you want to continue?"
+msgstr ""
+"Yeni tanımanın üzərinə yaza biləcəyi dəyişikliklər var.\n"
+"\n"
+"Davam etmək istəyirsiniz?"
+
+#: ../src/ocrfeeder/studio/widgetModeler.py:509
+msgid "Recognizing Page"
+msgstr "Səhifə tanınır"
+
+#: ../src/ocrfeeder/studio/widgetModeler.py:526
+msgid "Recognizing Document"
+msgstr "Sənəd tanınır"
+
+#: ../src/ocrfeeder/studio/widgetModeler.py:527
+#, python-format
+msgid "Recognizing page %(page_number)s/%(total_pages)s. Please wait…"
+msgstr "Səhifə tanınır %(page_number)s/%(total_pages)s. Gözləyin…"
+
+#: ../src/ocrfeeder/studio/widgetModeler.py:601
+#, python-format
+msgid "Export to %(format_name)s"
+msgstr "%(format_name)s formatına ixrac et"
+
+#: ../src/ocrfeeder/studio/widgetModeler.py:625
+msgid "What kind of PDF document do you wish?"
+msgstr "Hansı növ PDF sənədi istəyirsiniz?"
+
+#: ../src/ocrfeeder/studio/widgetModeler.py:627
+msgid "From scratch"
+msgstr "Sıfırdan"
+
+#: ../src/ocrfeeder/studio/widgetModeler.py:629
+msgid "Creates a new PDF from scratch."
+msgstr "Sıfırdan yeni PDF yaradır."
+
+#: ../src/ocrfeeder/studio/widgetModeler.py:632
+msgid "Searchable PDF"
+msgstr "Axtarıla bilən PDF"
+
+#: ../src/ocrfeeder/studio/widgetModeler.py:633
+msgid "Creates a PDF based on the images but with searchable text."
+msgstr "Şəkillər əsasında, amma axtarıla bilən mətnlə PDF yaradır."
+
+#: ../src/ocrfeeder/studio/widgetModeler.py:667
+msgid "OCRFeeder Projects"
+msgstr "OCRFeeder layihələri"
+
+#: ../src/ocrfeeder/studio/widgetModeler.py:714
+#, python-format
+msgid ""
+"<b>A file named \"%(name)s\" already exists. Do you want to replace it?</b>\n"
+"\n"
+"The file exists in \"%(dir)s\". Replacing it will overwrite its contents."
+msgstr ""
+"<b>“%(name)s” adlı fayl artıq mövcuddur. Onu əvəz etmək istəyirsiniz?</b>\n"
+"\n"
+"Fayl “%(dir)s” içindədir. Onu əvəz etsəniz, məzmununun üzərinə yazılacaq."
+
+#: ../src/ocrfeeder/studio/widgetModeler.py:721
+msgid "Replace"
+msgstr "Əvəz et"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:62 ../src/ocrfeeder/studio/pagesiconview.py:78
+msgid "Pages"
+msgstr "Səhifələr"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:82
+msgid "_File"
+msgstr "_Fayl"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:83
+msgid "_Quit"
+msgstr "_Çıx"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:83
+msgid "Exit the program"
+msgstr "Proqramdan çıx"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:84
+msgid "_Open"
+msgstr "_Aç"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:84
+msgid "Open project"
+msgstr "Layihə aç"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:85
+msgid "_Save"
+msgstr "_Saxla"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:85
+msgid "Save project"
+msgstr "Layihəni saxla"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:86
+msgid "_Save As…"
+msgstr "_Fərqli saxla…"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:86
+msgid "Save project with a chosen name"
+msgstr "Layihəni seçilmiş adla saxla"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:87
+msgid "_Add Image"
+msgstr "_Şəkil əlavə et"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:87
+msgid "Add another image"
+msgstr "Başqa şəkil əlavə et"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:88
+msgid "Add _Folder"
+msgstr "_Qovluq əlavə et"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:88
+msgid "Add all images in a folder"
+msgstr "Qovluqdakı bütün şəkilləri əlavə et"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:89
+msgid "Append Project"
+msgstr "Layihəni sona əlavə et"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:89
+msgid "Load a project and append it to the current one"
+msgstr "Layihəni yüklə və cari layihənin sonuna əlavə et"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:90
+msgid "_Import PDF"
+msgstr "PDF _idxal et"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:90
+msgid "Import PDF"
+msgstr "PDF idxal et"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:91
+msgid "_Export…"
+msgstr "İ_xrac et…"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:91
+msgid "Export to a chosen format"
+msgstr "Seçilmiş formata ixrac et"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:92
+msgid "_Edit"
+msgstr "_Redaktə et"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:93
+msgid "_Edit Page"
+msgstr "Səhifəni _redaktə et"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:93
+msgid "Edit page settings"
+msgstr "Səhifə tənzimləmələrini redaktə et"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:94
+msgid "_Preferences"
+msgstr "_Seçimlər"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:94
+msgid "Configure the application"
+msgstr "Tətbiqi tənzimlə"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:95
+msgid "_Delete Page"
+msgstr "Səhifəni _sil"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:95
+msgid "Delete current page"
+msgstr "Cari səhifəni sil"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:96
+msgid "Move Page Do_wn"
+msgstr "Səhifəni _aşağı köçür"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:96
+msgid "Move page down"
+msgstr "Səhifəni aşağı köçür"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:97
+msgid "Move Page Up"
+msgstr "Səhifəni yuxarı köçür"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:97
+msgid "Move page up"
+msgstr "Səhifəni yuxarı köçür"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:98
+msgid "Select Next Page"
+msgstr "Növbəti səhifəni seç"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:98
+msgid "Select next page"
+msgstr "Növbəti səhifəni seç"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:99
+msgid "Select Previous Page"
+msgstr "Əvvəlki səhifəni seç"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:99
+msgid "Select previous page"
+msgstr "Əvvəlki səhifəni seç"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:100
+msgid "_Clear Project"
+msgstr "Layihəni _təmizlə"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:100
+msgid "Delete all images"
+msgstr "Bütün şəkilləri sil"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:101
+msgid "_View"
+msgstr "_Görünüş"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:102
+msgid "Zoom In"
+msgstr "Yaxınlaşdır"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:103
+msgid "Zoom Out"
+msgstr "Uzaqlaşdır"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:104
+msgid "Best Fit"
+msgstr "Ən yaxşı sığma"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:105
+msgid "Normal Size"
+msgstr "Normal ölçü"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:106
+msgid "_Document"
+msgstr "_Sənəd"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:107 ../src/ocrfeeder/studio/widgetPresenter.py:1429
+msgid "_Tools"
+msgstr "_Alətlər"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:108
+msgid "_OCR Engines"
+msgstr "_OCR mühərrikləri"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:108
+msgid "Manage OCR engines"
+msgstr "OCR mühərriklərini idarə et"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:109
+msgid "_Unpaper"
+msgstr "_Unpaper"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:109
+msgid "Process image with unpaper"
+msgstr "Şəkli unpaper ilə emal et"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:110
+msgid "Image Des_kewer"
+msgstr "Şəkil _düzləndiricisi"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:111
+msgid "Tries to straighten the image"
+msgstr "Şəkli düzləndirməyə çalışır"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:113 ../src/ocrfeeder/studio/widgetPresenter.py:114
+msgid "_Help"
+msgstr "_Kömək"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:114
+msgid "Help contents"
+msgstr "Köməyin məzmunu"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:115
+msgid "_About"
+msgstr "_Haqqında"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:115
+msgid "About this application"
+msgstr "Bu tətbiq haqqında"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:117
+msgid "_Recognize Document"
+msgstr "Sənədi _tanı"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:118
+msgid "Automatically detect and recognize all pages"
+msgstr "Bütün səhifələri avtomatik aşkarla və tanı"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:121
+msgid "R_ecognize Page"
+msgstr "_Səhifəni tanı"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:122
+msgid "Automatically detect and recognize the current page"
+msgstr "Cari səhifəni avtomatik aşkarla və tanı"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:125
+msgid "Recognize _Selected Areas"
+msgstr "S_eçilmiş sahələri tanı"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:126
+msgid "Recognize Selected Areas"
+msgstr "Seçilmiş sahələri tanı"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:129
+msgid "Select _All Areas"
+msgstr "_Bütün sahələri seç"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:130
+msgid "Select all content areas"
+msgstr "Bütün məzmun sahələrini seç"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:133
+msgid "Select _Previous Area"
+msgstr "Ə_vvəlki sahəni seç"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:134
+msgid "Select the previous area from the content areas"
+msgstr "Məzmun sahələrindən əvvəlki sahəni seç"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:137
+msgid "Select _Next Area"
+msgstr "_Növbəti sahəni seç"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:138
+msgid "Select the next area from the content areas"
+msgstr "Məzmun sahələrindən növbəti sahəni seç"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:141
+msgid "Delete Selected Areas"
+msgstr "Seçilmiş sahələri sil"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:142
+msgid "Deletes all the currently selected content areas"
+msgstr "Hazırda seçilmiş bütün məzmun sahələrini silir"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:144
+msgid "_Generate ODT"
+msgstr "ODT _yarat"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:144
+msgid "Export to ODT"
+msgstr "ODT-yə ixrac et"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:146
+msgid "Import Page From S_canner"
+msgstr "Səhifəni _skanerdən idxal et"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:148
+msgid "Import From Scanner"
+msgstr "Skanerdən idxal et"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:151
+msgid "_Copy to Clipboard"
+msgstr "Mübadilə buferinə _kopyala"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:153
+msgid "Copy recognized text to clipboard"
+msgstr "Tanınmış mətni mübadilə buferinə kopyala"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:156
+msgid "Spell_checker"
+msgstr "_Orfoqrafiya yoxlayıcısı"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:158
+msgid "Spell Check Recognized Text"
+msgstr "Tanınmış mətnin orfoqrafiyasını yoxla"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:262
+msgid "No language"
+msgstr "Dil yoxdur"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:330
+msgid "Area editor"
+msgstr "Sahə redaktoru"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:338
+msgid "Sets the content area's upper left corner's X coordinate"
+msgstr "Məzmun sahəsinin sol yuxarı küncünün X koordinatını təyin edir"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:342
+msgid "Sets the content area's upper left corner's Y coordinate"
+msgstr "Məzmun sahəsinin sol yuxarı küncünün Y koordinatını təyin edir"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:346
+msgid "Sets the content area's width"
+msgstr "Məzmun sahəsinin enini təyin edir"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:349
+msgid "Sets the content area's height"
+msgstr "Məzmun sahəsinin hündürlüyünü təyin edir"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:352 ../src/ocrfeeder/studio/widgetPresenter.py:577
+msgid "_Text"
+msgstr "_Mətn"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:353
+msgid "Set this content area to be the text type"
+msgstr "Bu məzmun sahəsini mətn növünə təyin et"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:356
+msgid "_Image"
+msgstr "_Şəkil"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:357
+msgid "Set this content area to be the image type"
+msgstr "Bu məzmun sahəsini şəkil növünə təyin et"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:360
+msgid "Type"
+msgstr "Növ"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:372
+msgid "Clip"
+msgstr "Kəsim"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:456
+msgid "Bounds"
+msgstr "Sərhədlər"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:461
+msgid "_X:"
+msgstr "_X:"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:470
+msgid "_Y:"
+msgstr "_Y:"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:482 ../src/ocrfeeder/studio/widgetPresenter.py:854
+msgid "_Width:"
+msgstr "_En:"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:491
+msgid "Hei_ght:"
+msgstr "_Hündürlük:"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:517
+msgid "Left"
+msgstr "Sol"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:519
+msgid "Set text to be left aligned"
+msgstr "Mətni sola düzləndir"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:523
+msgid "Center"
+msgstr "Mərkəz"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:525
+msgid "Set text to be centered"
+msgstr "Mətni mərkəzlə"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:529
+msgid "Right"
+msgstr "Sağ"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:531
+msgid "Set text to be right aligned"
+msgstr "Mətni sağa düzləndir"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:535
+msgid "Fill"
+msgstr "Doldur"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:537
+msgid "Set text to be fill its area"
+msgstr "Mətni sahəsini dolduracaq şəkildə təyin et"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:547
+msgid "OC_R"
+msgstr "_OCR"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:549
+msgid "Perform OCR on this content area using the selected OCR engine."
+msgstr "Seçilmiş OCR mühərriki ilə bu məzmun sahəsində OCR apar."
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:555
+msgid "OCR engine to recognize this content area"
+msgstr "Bu məzmun sahəsini tanıyacaq OCR mühərriki"
+
+#. Text Properties
+#: ../src/ocrfeeder/studio/widgetPresenter.py:562
+msgid "Text Properties"
+msgstr "Mətnin xüsusiyyətləri"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:585
+msgid "Font"
+msgstr "Şrift"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:592
+msgid "Align"
+msgstr "Düzləndir"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:596
+msgid "Spacing"
+msgstr "Aralıq"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:598
+msgid "Set the text's letter spacing"
+msgstr "Mətnin hərf aralığını təyin et"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:600
+msgid "Set the text's line spacing"
+msgstr "Mətnin sətir aralığını təyin et"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:605
+msgid "_Line:"
+msgstr "_Sətir:"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:616
+msgid "L_etter:"
+msgstr "_Hərf:"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:628
+msgid "Sty_le"
+msgstr "_Üslub"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:635
+msgid "Angle"
+msgstr "Bucaq"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:638
+msgid "Mis_c"
+msgstr "_Müxtəlif"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:641 ../src/ocrfeeder/studio/widgetPresenter.py:1696
+msgid "Language"
+msgstr "Dil"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:648
+msgid "OCR engine to recogni_ze this area:"
+msgstr "Bu sahəni _tanıyacaq OCR mühərriki:"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:662
+msgid "Detect"
+msgstr "Aşkarla"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:664
+msgid "Angle:"
+msgstr "Bucaq:"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:751
+msgid "Save File"
+msgstr "Faylı saxla"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:754
+msgid "Open File"
+msgstr "Faylı aç"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:758
+msgid "Open Folder"
+msgstr "Qovluğu aç"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:789
+msgid "Pages to export"
+msgstr "İxrac ediləcək səhifələr"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:791
+msgid "All"
+msgstr "Hamısı"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:792
+msgid "Current"
+msgstr "Cari"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:812
+msgid "Choose the format"
+msgstr "Formatı seçin"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:829 ../src/ocrfeeder/studio/widgetPresenter.py:840
+msgid "Page size"
+msgstr "Səhifənin ölçüsü"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:845
+msgid "Custom…"
+msgstr "Fərdi…"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:859
+msgid "_Height:"
+msgstr "_Hündürlük:"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:868
+msgid "Affected pages"
+msgstr "Təsir ediləcək səhifələr"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:870
+msgid "C_urrent"
+msgstr "_Cari"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:871
+msgid "_All"
+msgstr "_Hamısı"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:943
+msgid "Preview"
+msgstr "Önbaxış"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:950
+msgid "_Preview"
+msgstr "Ön_baxış"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:977
+msgid "Performing Unpaper"
+msgstr "Unpaper icra edilir"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:977
+msgid "Performing unpaper. Please wait…"
+msgstr "unpaper icra edilir. Gözləyin…"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:1021
+msgid "Noise Filter Intensity"
+msgstr "Küy süzgəcinin intensivliyi"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:1023 ../src/ocrfeeder/studio/widgetPresenter.py:1055
+msgid "Default"
+msgstr "Standart"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:1026 ../src/ocrfeeder/studio/widgetPresenter.py:1058
+msgid "None"
+msgstr "Heç biri"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:1053
+msgid "Gray Filter Size"
+msgstr "Boz süzgəcinin ölçüsü"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:1056
+msgid "Custom"
+msgstr "Fərdi"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:1085
+msgid "Black Filter"
+msgstr "Qara süzgəc"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:1086
+msgid "Use"
+msgstr "İstifadə et"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:1093
+msgid "Extra Options"
+msgstr "Əlavə seçimlər"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:1095
+msgid "Unpaper's command line arguments"
+msgstr "Unpaper-in əmr sətri arqumentləri"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:1153
+msgid "Unpaper Preferences"
+msgstr "Unpaper seçimləri"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:1213 ../src/ocrfeeder/studio/widgetPresenter.py:1224
+msgid "An error occurred!"
+msgstr "Xəta baş verdi!"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:1294
+msgid "Cancelled"
+msgstr "İmtina edildi"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:1310
+msgid "Preferences"
+msgstr "Seçimlər"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:1379
+msgid "_General"
+msgstr "_Ümumi"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:1387
+msgid "_Recognition"
+msgstr "_Tanıma"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:1396
+msgid "Select boxes' colors"
+msgstr "Seçim qutularının rəngləri"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:1402
+msgid "Te_xt areas' fill color"
+msgstr "_Mətn sahələrinin doldurma rəngi"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:1408
+msgid "Text areas' _stroke color"
+msgstr "Mətn sahələrinin _cizgi rəngi"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:1414
+msgid "_Image areas' fill color"
+msgstr "_Şəkil sahələrinin doldurma rəngi"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:1434
+msgid "Path to unpaper"
+msgstr "unpaper-in yolu"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:1438
+msgid "Choose"
+msgstr "Seç"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:1446 ../src/ocrfeeder/studio/widgetPresenter.py:1723 ../src/ocrfeeder/studio/widgetPresenter.py:1761 ../src/ocrfeeder/studio/widgetPresenter.py:1783 ../src/ocrfeeder/studio/widgetPresenter.py:1880
+msgid "OCR Engines"
+msgstr "OCR mühərrikləri"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:1448
+msgid "The engine that should be used when performing the automatic recognition."
+msgstr "Avtomatik tanıma zamanı istifadə olunmalı mühərrik."
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:1459
+msgid "Favorite _engine:"
+msgstr "Sevimli _mühərrik:"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:1474
+msgid "Window size"
+msgstr "Pəncərə ölçüsü"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:1475
+msgid "A_utomatic"
+msgstr "_Avtomatik"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:1476
+msgid "Cu_stom"
+msgstr "_Fərdi"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:1486
+msgid "The window size is the detection algorithm's subdivision areas' size."
+msgstr "Pəncərə ölçüsü aşkarlama alqoritminin bölgü sahələrinin ölçüsüdür."
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:1499
+msgid "Columns Detection"
+msgstr "Sütunların aşkarlanması"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:1504
+msgid "_Improve columns detection"
+msgstr "Sütunların aşkarlanmasını _yaxşılaşdır"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:1506
+msgid "Use a post-detection algorithm to improve the detection of columns"
+msgstr "Sütunların aşkarlanmasını yaxşılaşdırmaq üçün aşkarlamadan sonrakı alqoritmdən istifadə et"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:1517 ../src/ocrfeeder/studio/widgetPresenter.py:1591
+msgid "_Automatic"
+msgstr "_Avtomatik"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:1518 ../src/ocrfeeder/studio/widgetPresenter.py:1592
+msgid "Custo_m"
+msgstr "F_ərdi"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:1522
+msgid "The columns' minimum width in pixels"
+msgstr "Sütunların piksellə minimum eni"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:1538
+msgid "Minimum width that a column should have:"
+msgstr "Sütunun ola biləcəyi minimum en:"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:1560
+msgid "Recognized Text"
+msgstr "Tanınmış mətn"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:1561
+msgid "_Fix line breaks and hyphenization"
+msgstr "Sətir sonlarını və defisləmələri _düzəlt"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:1563
+msgid "Removes single line breaks and hyphenization from text generated by OCR engines"
+msgstr "OCR mühərriklərinin yaratdığı mətndən tək sətir sonlarını və defisləmələri silir"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:1578
+msgid "A_djust content areas' bounds"
+msgstr "Məzmun sahələrinin sərhədlərini _tənzimlə"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:1580
+msgid "Use a post-detection algorithm to shorten the contents areas' margins"
+msgstr "Məzmun sahələrinin kənar boşluqlarını qısaltmaq üçün aşkarlamadan sonrakı alqoritmdən istifadə et"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:1596
+msgid "The maximum size for the content areas' margins in pixels"
+msgstr "Məzmun sahələrinin kənar boşluqlarının piksellə maksimum ölçüsü"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:1613
+msgid "Maximum size that the content areas' margins should have:"
+msgstr "Məzmun sahələrinin kənar boşluqlarının ola biləcəyi maksimum ölçü:"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:1660
+msgid "Image Pre-processing"
+msgstr "Şəklin ilkin emalı"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:1661
+msgid "Des_kew images"
+msgstr "Şəkilləri _düzləndir"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:1663
+msgid "Tries to straighten the images before they are added"
+msgstr "Şəkilləri əlavə edilməzdən əvvəl düzləndirməyə çalışır"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:1672
+msgid "_Unpaper images"
+msgstr "Şəkillərə _unpaper tətbiq et"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:1674
+msgid "Cleans the image using the Unpaper pre-processor"
+msgstr "Unpaper ilkin emalçısı ilə şəkli təmizləyir"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:1678
+msgid "Unpaper _Preferences"
+msgstr "Unpaper _seçimləri"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:1700
+msgid ""
+"The language may affect how the OCR engines work.\n"
+"If an engine is set to support languages but does not support the one chosen, it may result in blank text.\n"
+"You can choose \"No Language\" to prevent this."
+msgstr ""
+"Dil OCR mühərriklərinin işinə təsir edə bilər.\n"
+"Mühərrikin dil dəstəyi varsa, amma seçilmiş dili dəstəkləmirsə, nəticə boş mətn ola bilər.\n"
+"Bunun qarşısını almaq üçün “Dil yoxdur” seçə bilərsiniz."
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:1709
+msgid "Default _language:"
+msgstr "Standart _dil:"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:1737
+msgid "Engines to be added"
+msgstr "Əlavə ediləcək mühərriklər"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:1742
+msgid "Include"
+msgstr "Daxil et"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:1746 ../src/ocrfeeder/studio/widgetPresenter.py:1787
+msgid "Engine"
+msgstr "Mühərrik"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:1794
+msgid "De_tect"
+msgstr "_Aşkarla"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:1809
+msgid "Are you sure you want to delete this engine?"
+msgstr "Bu mühərriki silmək istədiyinizə əminsiniz?"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:1882
+#, python-format
+msgid "%s engine"
+msgstr "%s mühərriki"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:1914
+msgid "_Name:"
+msgstr "_Ad:"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:1915
+msgid "Engine name"
+msgstr "Mühərrikin adı"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:1917
+msgid "_Image format:"
+msgstr "_Şəkil formatı:"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:1919
+msgid "The required image format"
+msgstr "Tələb olunan şəkil formatı"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:1921
+msgid "_Failure string:"
+msgstr "_Uğursuzluq sətri:"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:1923
+msgid "The failure string or character that this engine uses"
+msgstr "Bu mühərrikin istifadə etdiyi uğursuzluq sətri və ya simvolu"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:1926
+msgid "Engine _path:"
+msgstr "Mühərrikin _yolu:"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:1928
+msgid "The path to the engine program"
+msgstr "Mühərrik proqramının yolu"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:1930
+msgid "Engine _arguments:"
+msgstr "Mühərrikin _arqumentləri:"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:1932
+msgid "Arguments: use $IMAGE for image and $FILE if it writes to a file"
+msgstr "Arqumentlər: şəkil üçün $IMAGE, fayla yazırsa $FILE istifadə edin"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:1936
+msgid "Engine _language argument:"
+msgstr "Mühərrikin _dil arqumenti:"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:1938
+msgid "The language argument in case this engine uses it (for example \"-l\"). In order for it to work, the engine's arguments should have the $LANG keyword."
+msgstr "Bu mühərrik istifadə edirsə, dil arqumenti (məsələn, “-l”). Bunun işləməsi üçün mühərrikin arqumentlərində $LANG açar sözü olmalıdır."
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:1944
+msgid "Engine lan_guages:"
+msgstr "Mühərrikin d_illəri:"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:1946
+msgid "The languages this engine supports. This should be given as pairs of the language in the ISO 639-1 and the engine's corresponding language (for example \"en:eng,pt:por,es:esp\"). In order for it to work, the engine's arguments should have the $LANG keyword."
+msgstr "Bu mühərrikin dəstəklədiyi dillər. ISO 639-1 dil kodu və mühərrikin ona uyğun dilindən ibarət cütlər kimi verilməlidir (məsələn, “en:eng,pt:por,es:esp”). Bunun işləməsi üçün mühərrikin arqumentlərində $LANG açar sözü olmalıdır."
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:1987
+msgid "Error setting the new engine; please check your engine settings."
+msgstr "Yeni mühərriki təyin edərkən xəta; mühərrik tənzimləmələrinizi yoxlayın."
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:1987
+msgid "Warning"
+msgstr "Xəbərdarlıq"
+
+#: ../src/ocrfeeder/studio/widgetPresenter.py:2023
+msgid "translator-credits"
+msgstr "Ramal Rahimov <jhonaluman@gmail.com>, 2026"
